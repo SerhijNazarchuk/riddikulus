@@ -4,3 +4,5 @@ GitHub Pages: распакуйте архив, загрузите содержи
 Локально: откройте index.html. UA/EN; звук после начала игры.
 Оригинальные синтезированные WAV и Web Audio API.
 Игровые файлы идентичны принятой v0.2 Alpha. Автоматическая браузерная проверка не завершена (Chromium не запустился корректно).
+
+Version 1.0.1: explicit scene layers, animation restart, reduced-motion static effects, cache-busted CSS/JS.
